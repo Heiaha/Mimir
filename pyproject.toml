@@ -9,7 +9,7 @@ dependencies = [
     "fen-parser",
     "matplotlib~=3.11.2",
     "numpy~=2.5.5",
-    "polars~=2.1.0",
+    "polars~=2.2.0",
     "PyYAML~=6.0.3",
     "seaborn~=0.13.2",
     "torch~=2.14.1",

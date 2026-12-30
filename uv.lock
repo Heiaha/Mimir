@@ -87,9 +87,12 @@ wheels = [
 
 [[package]]
 name = "chess"
-version = "1.11.2"
+version = "2.1.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/93/09/7d04d7581ae3bb8b598017941781bceb7959dd1b13e3ebf7b6a2cd843bc9/chess-1.11.2.tar.gz", hash = "sha256:a8b43e5678fdb3000695bdaa573117ad683761e5ca38e591c4826eba6d25bb39", size = 6131385, upload-time = "2025-02-25T19:10:27.328Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/68/a9/5d6e9425b53f309629e19e88eed5ad8ec2eb640718ba21e17611f79ecb8f/chess-2.1.0.tar.gz", hash = "sha256:6ab7bbe593fd7a7462b51d2e929f40bc166727204875b3fcd02cbb4d7cd0e8ea", size = 259612, upload-time = "2026-12-25T23:40:31.758Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/b1/b3/a0b579601946fc2730d32f0685cbd9516ab03934a853830d2dc4c9cef813/chess-2.1.0-py3-none-any.whl", hash = "sha256:fbdb9b008e15525d47fd7fbdcd36c78df562899b80a4978439a7c29dc1b0ef39", size = 195728, upload-time = "2026-12-25T23:40:30.471Z" },
+]
 
 [[package]]
 name = "colorama"
@@ -722,7 +725,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "chess", specifier = "~=1.11.2" },
+    { name = "chess", specifier = "~=2.1.0" },
     { name = "fen-parser", directory = "fen_parser" },
     { name = "matplotlib", specifier = "~=3.11.2" },
     { name = "numpy", specifier = "~=2.5.5" },
